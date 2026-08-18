@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareerPath - Build Your Future</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<header>
+    <nav class="navbar">
+
+        <div class="logo">
+            <i class="fa-solid fa-route"></i>
+            Career<span>Path</span>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#careers">Career Paths</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#roadmap">Roadmap</a></li>
+            <li><a href="#about">About</a></li>
+        </ul>
+
+        <button class="nav-btn" onclick="showMessage()">
+            Get Started
+        </button>
+
+        <div class="menu-icon">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+
+    </nav>
+</header>
+
+
+<!-- ================= HERO SECTION ================= -->
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <p class="small-title">
+            <i class="fa-solid fa-star"></i>
+            YOUR FUTURE STARTS HERE
+        </p>
+
+        <h1>
+            Discover Your
+            <span>Perfect Career Path</span>
+        </h1>
+
+        <p class="hero-text">
+            Explore exciting career opportunities, discover the skills
+            you need, and create a roadmap to achieve your professional goals.
+        </p>
+
+        <div class="hero-buttons">
+            <button class="primary-btn" onclick="scrollToCareers()">
+                Explore Careers
+                <i class="fa-solid fa-arrow-right"></i>
+            </button>
+
+            <button class="secondary-btn" onclick="showMessage()">
+                <i class="fa-solid fa-compass"></i>
+                Find My Path
+            </button>
+        </div>
+
+        <div class="stats">
+
+            <div>
+                <h3>50+</h3>
+                <p>Career Paths</p>
+            </div>
+
+            <div>
+                <h3>100+</h3>
+                <p>Skills</p>
+            </div>
+
+            <div>
+                <h3>25K+</h3>
+                <p>Learners</p>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <div class="hero-visual">
+
+        <div class="circle-bg"></div>
+
+        <div class="career-card floating-card">
+
+            <div class="card-icon">
+                <i class="fa-solid fa-laptop-code"></i>
+            </div>
+
+            <div>
+                <h3>Software Developer</h3>
+                <p>High Demand Career</p>
+            </div>
+
+            <span class="check">
+                <i class="fa-solid fa-check"></i>
+            </span>
+
+        </div>
+
+        <div class="skill-card floating-card">
+
+            <i class="fa-solid fa-chart-line"></i>
+
+            <div>
+                <strong>Career Growth</strong>
+                <p>+85% Opportunity</p>
+            </div>
+
+        </div>
+
+        <div class="main-icon">
+            <i class="fa-solid fa-user-graduate"></i>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= CAREER PATHS ================= -->
+
+<section class="section" id="careers">
+
+    <div class="section-heading">
+
+        <p>EXPLORE OPPORTUNITIES</p>
+
+        <h2>
+            Choose Your <span>Career Path</span>
+        </h2>
+
+        <p class="description">
+            Find a career that matches your interests, skills and ambitions.
+        </p>
+
+    </div>
+
+
+    <div class="career-grid">
+
+        <div class="career-box">
+
+            <div class="career-icon blue">
+                <i class="fa-solid fa-code"></i>
+            </div>
+
+            <h3>Software Development</h3>
+
+            <p>
+                Build websites, applications and software solutions.
+            </p>
+
+            <div class="tags">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>Java</span>
+            </div>
+
+            <button onclick="careerInfo('Software Development')">
+                View Path <i class="fa-solid fa-arrow-right"></i>
+            </button>
+
+        </div>
+
+
+        <div class="career-box">
+
+            <div class="career-icon purple">
+                <i class="fa-solid fa-brain"></i>
+            </div>
+
+            <h3>AI & Machine Learning</h3>
+
+            <p>
+                Create intelligent systems using data and algorithms.
+            </p>
+
+            <div class="tags">
+                <span>Python</span>
+                <span>AI</span>
+                <span>ML</span>
+            </div>
+
+            <button onclick="careerInfo('AI & Machine Learning')">
+                View Path <i class="fa-solid fa-arrow-right"></i>
+            </button>
+
+        </div>
+
+
+        <div class="career-box">
+
+            <div class="career-icon green">
+                <i class="fa-solid fa-shield-halved"></i>
+            </div>
+
+            <h3>Cyber Security</h3>
+
+            <p>
+                Protect networks, systems and digital information.
+            </p>
+
+            <div class="tags">
+                <span>Linux</span>
+                <span>Networking</span>
+                <span>Security</span>
+            </div>
+
+            <button onclick="careerInfo('Cyber Security')">
+                View Path <i class="fa-solid fa-arrow-right"></i>
+            </button>
+
+        </div>
+
+
+        <div class="career-box">
+
+            <div class="career-icon orange">
+                <i class="fa-solid fa-database"></i>
+            </div>
+
+            <h3>Data Science</h3>
+
+            <p>
+                Turn data into meaningful insights and decisions.
+            </p>
+
+            <div class="tags">
+                <span>Python</span>
+                <span>SQL</span>
+                <span>Statistics</span>
+            </div>
+
+            <button onclick="careerInfo('Data Science')">
+                View Path <i class="fa-solid fa-arrow-right"></i>
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= SKILLS ================= -->
+
+<section class="skills-section" id="skills">
+
+    <div class="section-heading">
+
+        <p>BUILD YOUR SKILLS</p>
+
+        <h2>
+            Skills That <span>Move You Forward</span>
+        </h2>
+
+    </div>
+
+
+    <div class="skills-container">
+
+        <div class="skill-item">
+
+            <div class="skill-title">
+                <span>Programming</span>
+                <strong>85%</strong>
+            </div>
+
+            <div class="progress">
+                <div class="progress-bar" style="width:85%"></div>
+            </div>
+
+        </div>
+
+
+        <div class="skill-item">
+
+            <div class="skill-title">
+                <span>Communication</span>
+                <strong>75%</strong>
+            </div>
+
+            <div class="progress">
+                <div class="progress-bar" style="width:75%"></div>
+            </div>
+
+        </div>
+
+
+        <div class="skill-item">
+
+            <div class="skill-title">
+                <span>Problem Solving</span>
+                <strong>90%</strong>
+            </div>
+
+            <div class="progress">
+                <div class="progress-bar" style="width:90%"></div>
+            </div>
+
+        </div>
+
+
+        <div class="skill-item">
+
+            <div class="skill-title">
+                <span>Teamwork</span>
+                <strong>80%</strong>
+            </div>
+
+            <div class="progress">
+                <div class="progress-bar" style="width:80%"></div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= ROADMAP ================= -->
+
+<section class="section roadmap-section" id="roadmap">
+
+    <div class="section-heading">
+
+        <p>YOUR JOURNEY</p>
+
+        <h2>
+            Career <span>Roadmap</span>
+        </h2>
+
+        <p class="description">
+            Follow these simple steps to transform your interests into a successful career.
+        </p>
+
+    </div>
+
+
+    <div class="roadmap">
+
+        <div class="road-step">
+
+            <div class="step-number">01</div>
+
+            <div>
+                <h3>Discover Yourself</h3>
+                <p>
+                    Identify your interests, strengths and career goals.
+                </p>
+            </div>
+
+        </div>
+
+
+        <div class="road-step">
+
+            <div class="step-number">02</div>
+
+            <div>
+                <h3>Choose a Career</h3>
+                <p>
+                    Explore different career options and select your path.
+                </p>
+            </div>
+
+        </div>
+
+
+        <div class="road-step">
+
+            <div class="step-number">03</div>
+
+            <div>
+                <h3>Learn Skills</h3>
+                <p>
+                    Develop technical and professional skills required for your career.
+                </p>
+            </div>
+
+        </div>
+
+
+        <div class="road-step">
+
+            <div class="step-number">04</div>
+
+            <div>
+                <h3>Build Projects</h3>
+                <p>
+                    Apply your knowledge by creating real-world projects.
+                </p>
+            </div>
+
+        </div>
+
+
+        <div class="road-step">
+
+            <div class="step-number">05</div>
+
+            <div>
+                <h3>Start Your Career</h3>
+                <p>
+                    Prepare your resume, attend interviews and start your professional journey.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= CALL TO ACTION ================= -->
+
+<section class="cta" id="about">
+
+    <div>
+
+        <h2>Ready to Build Your Future?</h2>
+
+        <p>
+            Start exploring career opportunities and take the first step today.
+        </p>
+
+        <button onclick="scrollToCareers()">
+            Start Exploring
+            <i class="fa-solid fa-arrow-right"></i>
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <div class="footer-logo">
+        <i class="fa-solid fa-route"></i>
+        Career<span>Path</span>
+    </div>
+
+    <p>
+        © 2026 CareerPath. Build your future with confidence.
+    </p>
+
+    <div class="social">
+
+        <i class="fa-brands fa-facebook"></i>
+        <i class="fa-brands fa-instagram"></i>
+        <i class="fa-brands fa-linkedin"></i>
+        <i class="fa-brands fa-github"></i>
+
+    </div>
+
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
